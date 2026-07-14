@@ -1,0 +1,23 @@
+# === 敏感信息 ===
+data/settings.json
+
+# === 用户数据 ===
+data/chroma_db/
+data/conversations.json
+uploads/
+logs/
+
+# === AI模型缓存（用户首次使用会自动下载）===
+data/models/
+
+# === Python 编译缓存 ===
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# === 操作系统文件 ===
+Thumbs.db
+.DS_Store
