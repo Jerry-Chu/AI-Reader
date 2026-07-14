@@ -60,6 +60,7 @@ python start.py
 6. 切换到 **对话**（💬），开始提问！
 
 ---
+<img width="1920" height="870" alt="ScreenShot_2026-07-14_163359_459" src="https://github.com/user-attachments/assets/5d3e0315-457b-478f-b3d1-5128b85d59ab" />
 
 ## 功能详解
 
